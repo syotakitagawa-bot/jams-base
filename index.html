@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JAM'S BASE(ジャムベ) | ミセスグリーンアップル非公式ファンサイト</title>
+<meta name="description" content="JAM'S BASE(ジャムベ)は、ミセスグリーンアップル(Mrs. GREEN APPLE)を応援するファン=「JAM'S」のための非公式ファンサイト。日替わりコンテンツ、最新情報、グッズ紹介など毎日更新!">
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<style>
+  :root{
+    --apple-green:#8bc540;
+    --apple-green-dark:#5a9e2f;
+    --apple-red:#e6533c;
+    --cream:#fff8ec;
+    --ink:#2b2b2b;
+    --gold:#f2b705;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.7;
+  }
+  a{color:inherit;}
+  img{max-width:100%;display:block;}
+  section{scroll-margin-top:84px;}
+
+  /* ===== Header ===== */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,251,242,.9);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(43,43,43,.08);
+  }
+  .header-inner{
+    max-width:1100px;margin:0 auto;
+    display:flex;align-items:center;justify-content:space-between;
+    gap:16px;
+    padding:12px 24px;
+  }
+  .logo{
+    font-size:1.05rem;font-weight:800;letter-spacing:.01em;
+    display:flex;align-items:center;gap:10px;
+    color:var(--ink);
+    white-space:nowrap;
+    flex:0 0 auto;
+  }
+  .logo .emoji{
+    width:32px;height:32px;flex:0 0 32px;
+    border-radius:9px;
+    background:linear-gradient(135deg,var(--apple-green),var(--apple-green-dark));
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.05rem;
+  }
+  .logo .logo-sub{
+    font-size:.68rem;font-weight:700;color:#9a9384;
+    padding:2px 8px;border-radius:20px;background:rgba(139,197,64,.14);
+  }
+  nav{
+    display:flex;align-items:center;gap:2px;
+    overflow-x:auto;
+    scrollbar-width:none;
+    -ms-overflow-style:none;
+  }
+  nav::-webkit-scrollbar{display:none;}
+  nav a{
+    flex:0 0 auto;
+    text-decoration:none;font-weight:700;font-size:.82rem;
+    color:#5c574c;
+    padding:8px 13px;
+    border-radius:20px;
+    white-space:nowrap;
+    transition:color .15s,background-color .15s;
+  }
+  nav a:hover{color:var(--apple-green-dark);background:rgba(139,197,64,.14);}
+  .unofficial-badge{
+    background:transparent;color:#8f8a7c;
+    border:1px solid #ddd5c0;
+    font-size:.6rem;font-weight:700;
+    padding:2px 8px;border-radius:20px;margin-left:2px;
+    white-space:nowrap;
+    flex:0 0 auto;
+  }
+  @media(max-width:720px){
+    .header-inner{flex-wrap:wrap;padding:12px 16px;}
+    .logo{width:100%;}
+    nav{width:100%;justify-content:flex-start;}
+  }
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;
+    overflow:hidden;
+    background:radial-gradient(circle at 20% 20%,#a6d96a,transparent 60%),
+               radial-gradient(circle at 80% 80%,#ffd76a,transparent 55%),
+               linear-gradient(160deg,var(--apple-green) 0%,var(--apple-green-dark) 100%);
+    color:#fff;
+    text-align:center;
+    padding:70px 20px 90px;
+  }
+  .hero h1{
+    font-size:2.4rem;margin:0 0 10px;
+    text-shadow:0 3px 12px rgba(0,0,0,.2);
+  }
+  .hero p{font-size:1.05rem;opacity:.95;max-width:600px;margin:0 auto;}
+  .apple-decor{
+    position:absolute;font-size:3rem;opacity:.25;
+    animation:float 6s ease-in-out infinite;
+  }
+  .apple-decor.a1{top:10%;left:8%;animation-delay:0s;}
+  .apple-decor.a2{top:60%;left:85%;animation-delay:1.5s;}
+  .apple-decor.a3{top:75%;left:15%;animation-delay:3s;}
+  .apple-decor.a4{top:15%;left:80%;animation-delay:2s;}
+  @keyframes float{
+    0%,100%{transform:translateY(0) rotate(0deg);}
+    50%{transform:translateY(-18px) rotate(8deg);}
+  }
+
+  main{max-width:1000px;margin:0 auto;padding:0 20px;}
+
+  section{margin:50px 0;}
+  .section-title{
+    display:flex;align-items:center;gap:10px;
+    font-size:1.5rem;font-weight:900;margin-bottom:20px;
+    color:var(--apple-green-dark);
+  }
+  .section-title .bar{
+    width:8px;height:26px;background:var(--apple-red);border-radius:4px;
+  }
+
+  /* ===== Weekly timeline ===== */
+  .timeline-intro{font-size:.85rem;color:#777;margin:-6px 0 20px;}
+  .timeline{
+    position:relative;
+    margin-left:10px;
+    padding-left:26px;
+    border-left:3px solid #e0d9c4;
+  }
+  .timeline-item{
+    position:relative;
+    background:#fff;
+    border-radius:14px;
+    padding:16px 18px;
+    margin-bottom:16px;
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+  }
+  .timeline-item::before{
+    content:"";
+    position:absolute;
+    left:-33px;top:20px;
+    width:14px;height:14px;
+    border-radius:50%;
+    background:var(--apple-green);
+    border:3px solid #fff;
+    box-shadow:0 0 0 2px var(--apple-green);
+  }
+  .timeline-item.upcoming::before{background:var(--apple-red);box-shadow:0 0 0 2px var(--apple-red);}
+  .timeline-head{
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px;
+  }
+  .timeline-date{font-weight:800;color:var(--apple-green-dark);font-size:.85rem;}
+  .timeline-tag{
+    font-size:.68rem;font-weight:800;color:#fff;
+    padding:2px 10px;border-radius:10px;
+  }
+  .tag-release{background:#5a9e2f;}
+  .tag-live{background:#e6533c;}
+  .tag-event{background:#d99400;}
+  .tag-goods{background:#5a6fe6;}
+  .timeline-item h4{margin:0 0 6px;font-size:1rem;}
+  .timeline-item p{margin:0 0 8px;font-size:.88rem;color:#555;}
+  .timeline-item .src-link{font-size:.75rem;}
+  .timeline-item .src-link a{color:var(--apple-green-dark);font-weight:700;text-decoration:none;}
+  .timeline-item .src-link a:hover{text-decoration:underline;}
+  .timeline-foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:4px;}
+
+  /* ===== Xシェアボタン(共通) ===== */
+  .share-x-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:5px;flex:0 0 auto;
+    background:#000;color:#fff;border:none;cursor:pointer;
+    font-size:.68rem;font-weight:700;
+    padding:5px 12px;border-radius:14px;
+    font-family:inherit;
+    transition:transform .15s,background-color .15s;
+  }
+  .share-x-btn:hover{transform:translateY(-1px);background:#222;}
+
+  /* ===== 公式Xギャラリー ===== */
+  .x-gallery-intro{font-size:.85rem;color:#777;margin:-6px 0 20px;}
+  .x-gallery-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;
+    align-items:start;
+  }
+  .x-gallery-grid .twitter-tweet{margin:0 auto !important;}
+
+  /* ===== News ===== */
+  .news-list{list-style:none;padding:0;margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.06);}
+  .news-list li{
+    padding:16px 20px;border-bottom:1px solid #f0e9d8;
+    display:flex;gap:14px;align-items:baseline;
+  }
+  .news-list li:last-child{border-bottom:none;}
+  .news-date{font-size:.8rem;color:#999;white-space:nowrap;font-weight:700;}
+  .news-tag{
+    font-size:.7rem;font-weight:700;background:var(--apple-green);color:#fff;
+    padding:2px 8px;border-radius:8px;white-space:nowrap;
+  }
+
+  /* ===== X follow ===== */
+  .x-panel{
+    background:#000;color:#fff;border-radius:20px;
+    padding:34px 26px;text-align:center;
+    background-image:radial-gradient(circle at 90% 10%, #222 0%, #000 60%);
+  }
+  .x-panel h2{margin-top:0;font-size:1.4rem;}
+  .x-panel p{opacity:.85;max-width:520px;margin:0 auto 20px;font-size:.95rem;}
+  .x-follow-btn{
+    display:inline-flex;align-items:center;gap:10px;
+    background:#fff;color:#000;font-weight:800;
+    padding:12px 26px;border-radius:30px;text-decoration:none;
+    font-size:1rem;transition:transform .15s;
+  }
+  .x-follow-btn:hover{transform:scale(1.05);}
+  .x-follow-btn .xicon{
+    width:20px;height:20px;background:#000;color:#fff;border-radius:4px;
+    display:inline-flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:900;
+  }
+  .x-note{font-size:.75rem;opacity:.6;margin-top:16px;}
+
+  /* ===== Discography ===== */
+  .discography-list{display:flex;flex-direction:column;gap:14px;}
+  .disco-row{
+    display:flex;align-items:center;gap:16px;flex-wrap:wrap;
+    background:#fff;border-radius:14px;padding:16px 18px;
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+  }
+  .disco-row.upcoming{border:2px dashed var(--apple-red);}
+  .disco-cover{
+    width:60px;height:60px;flex:0 0 60px;border-radius:10px;
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.5rem;color:#fff;font-weight:900;
+  }
+  .disco-info{flex:1 1 220px;min-width:180px;}
+  .disco-info .disco-title{font-weight:800;font-size:1rem;}
+  .disco-info .disco-meta{font-size:.78rem;color:#888;margin-top:2px;}
+  .disco-play-btn{
+    display:inline-flex;flex-direction:column;align-items:center;gap:2px;
+    background:var(--apple-red);color:#fff;border:none;cursor:pointer;
+    font-weight:800;font-size:.82rem;
+    padding:10px 20px;border-radius:20px;
+    transition:transform .15s,filter .15s;
+    font-family:inherit;
+  }
+  .disco-play-btn:hover{transform:translateY(-2px);filter:brightness(1.06);}
+  .disco-play-btn.is-playing{background:#5c574c;}
+  .disco-play-sub{font-size:.62rem;font-weight:600;opacity:.85;}
+  .disco-official-btn{
+    background:#5c574c;color:#fff;font-size:.75rem;font-weight:700;
+    padding:8px 14px;border-radius:16px;text-decoration:none;
+  }
+  .disco-player{
+    flex-basis:100%;width:100%;
+  }
+  .disco-player iframe{
+    width:100%;aspect-ratio:16/9;border:0;border-radius:12px;
+    margin-top:12px;display:block;
+  }
+
+  /* ===== Affiliate ===== */
+  .affiliate-notice{
+    font-size:.78rem;color:#8a6d00;background:#fff6d8;border:1px solid #f2d879;
+    padding:10px 14px;border-radius:10px;margin-bottom:18px;
+  }
+  .aff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;}
+  .aff-card{
+    background:#fff;border-radius:16px;padding:18px;box-shadow:0 4px 14px rgba(0,0,0,.07);
+    display:flex;flex-direction:column;
+  }
+  .aff-thumb{
+    height:130px;border-radius:10px;margin-bottom:12px;
+    display:flex;align-items:center;justify-content:center;font-size:2.4rem;color:#fff;
+  }
+  .aff-card h4{margin:0 0 6px;font-size:.95rem;}
+  .aff-card .price{font-weight:800;color:var(--apple-red);margin-bottom:10px;font-size:.95rem;}
+  .aff-btn{
+    margin-top:auto;
+    background:var(--gold);color:#5a3d00;text-align:center;font-weight:800;
+    padding:10px;border-radius:10px;text-decoration:none;font-size:.85rem;
+  }
+  .aff-btn:hover{filter:brightness(1.05);}
+
+  /* ===== Countdown ===== */
+  .countdown-box{
+    background:linear-gradient(120deg,var(--apple-red),#ff8a6b);
+    color:#fff;border-radius:18px;padding:28px;text-align:center;
+  }
+  .countdown-box h2{margin-top:0;}
+  .countdown-nums{
+    display:flex;justify-content:center;gap:14px;margin-top:14px;flex-wrap:wrap;
+  }
+  .countdown-nums div{
+    background:rgba(255,255,255,.18);border-radius:12px;padding:12px 18px;min-width:70px;
+  }
+  .countdown-nums .num{font-size:1.8rem;font-weight:900;display:block;}
+  .countdown-nums .unit{font-size:.7rem;opacity:.85;}
+
+  footer{
+    background:#2b2b2b;color:#ccc;text-align:center;
+    padding:36px 20px;font-size:.8rem;margin-top:60px;
+  }
+  footer p{max-width:700px;margin:6px auto;}
+  footer a{color:#a6d96a;}
+
+  .disclaimer-box{
+    background:#f4f4f4;border-left:4px solid #999;
+    padding:14px 18px;border-radius:8px;font-size:.82rem;color:#555;margin-top:30px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo"><span class="emoji">🍏</span>JAM'S BASE<span class="logo-sub">ジャムベ</span><span class="unofficial-badge">非公式ファンサイト</span></div>
+    <nav>
+      <a href="#weekly-news">今週の情報</a>
+      <a href="#x-gallery">公式X</a>
+      <a href="#news">お知らせ</a>
+      <a href="#discography">音源</a>
+      <a href="#x-follow">X</a>
+      <a href="#affiliate">グッズ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <span class="apple-decor a1">🍏</span>
+  <span class="apple-decor a2">🍎</span>
+  <span class="apple-decor a3">🎸</span>
+  <span class="apple-decor a4">🎤</span>
+  <h1>JAM'S BASE(ジャムベ)</h1>
+  <p>毎日のぞきたくなる、JAM'S(ミセスグリーンアップルファン)のための小さな基地。日替わりコンテンツ・最新トピック・グッズ情報をゆる〜く更新中🍏</p>
+</div>
+
+<main>
+
+  <!-- ===== 今週のミセス最新情報 ===== -->
+  <section id="weekly-news">
+    <div class="section-title"><span class="bar"></span>今週のミセス最新情報</div>
+    <p class="timeline-intro">公式サイト・公式SNSの発表をもとに、今週(2026年7月6日〜12日)の主なトピックスを時系列でまとめています。詳細・最新情報は必ず公式サイト/公式SNSをご確認ください。</p>
+    <div class="timeline">
+
+      <div class="timeline-item" id="news-1">
+        <div class="timeline-head">
+          <span class="timeline-date">7/6(月)</span>
+          <span class="timeline-tag tag-release">音源</span>
+        </div>
+        <h4>6thアルバム 限定盤Box(Blu-ray/DVD付)紹介動画を公開</h4>
+        <p>9/30発売予定の6thフルオリジナルアルバム、限定盤に収録される映像内容を紹介する動画が公式サイトで公開されました。</p>
+        <div class="timeline-foot">
+          <div class="src-link">出典: <a href="https://mrsgreenapple.com/news/1/?lang=en" target="_blank" rel="noopener noreferrer">公式サイト NEWS</a></div>
+          <button class="share-x-btn" data-share-text="【6thアルバム】限定盤Box(Blu-ray/DVD付)紹介動画が公開されたよ🍏" data-share-anchor="news-1">𝕏 シェア</button>
+        </div>
+      </div>
+
+      <div class="timeline-item" id="news-2">
+        <div class="timeline-head">
+          <span class="timeline-date">7/6(月)</span>
+          <span class="timeline-tag tag-event">イベント</span>
+        </div>
+        <h4>TBS「音楽の日 2026」出演決定(7/18放送)</h4>
+        <p>TBS系音楽特番「音楽の日 2026」への出演が発表されました。</p>
+        <div class="timeline-foot">
+          <div class="src-link">出典: <a href="https://mrsgreenapple.com/news/1/?lang=en" target="_blank" rel="noopener noreferrer">公式サイト NEWS</a></div>
+          <button class="share-x-btn" data-share-text="Mrs. GREEN APPLE、TBS「音楽の日 2026」出演決定!7/18放送だよ🍏" data-share-anchor="news-2">𝕏 シェア</button>
+        </div>
+      </div>
+
+      <div class="timeline-item" id="news-3">
+        <div class="timeline-head">
+          <span class="timeline-date">7/7(火)</span>
+          <span class="timeline-tag tag-live">ライブ</span>
+        </div>
+        <h4>スタジアムツアー「ゼンジン未到とイ/ミュータブル〜間奏編〜」フォトギャラリー公開</h4>
+        <p>MUFGスタジアム(国立競技場)4デイズを含む全6公演で展開中のスタジアムツアーの公式フォトギャラリーが更新されました。</p>
+        <div class="timeline-foot">
+          <div class="src-link">出典: <a href="https://mrsgreenapple.com/news/1/?lang=en" target="_blank" rel="noopener noreferrer">公式サイト NEWS</a></div>
+          <button class="share-x-btn" data-share-text="スタジアムツアー「ゼンジン未到とイ/ミュータブル〜間奏編〜」のフォトギャラリーが公開されたよ🍏" data-share-anchor="news-3">𝕏 シェア</button>
+        </div>
+      </div>
+
+      <div class="timeline-item" id="news-4">
+        <div class="timeline-head">
+          <span class="timeline-date">7/8(水)</span>
+          <span class="timeline-tag tag-release">音源</span>
+        </div>
+        <h4>10周年記念ライブ映像作品「FJORD」より「Magic」ライブ映像を公開</h4>
+        <p>「MGA MAGICAL 10 YEARS ANNIVERSARY LIVE FJORD ON SCREEN」から、楽曲「Magic」のライブ映像が公式に公開されました。</p>
+        <div class="timeline-foot">
+          <div class="src-link">出典: <a href="https://mrsgreenapple.com/news/1/?lang=en" target="_blank" rel="noopener noreferrer">公式サイト NEWS</a></div>
+          <button class="share-x-btn" data-share-text="10周年記念ライブ映像作品「FJORD」より「Magic」のライブ映像が公開されたよ🍏" data-share-anchor="news-4">𝕏 シェア</button>
+        </div>
+      </div>
+
+      <div class="timeline-item" id="news-5">
+        <div class="timeline-head">
+          <span class="timeline-date">7/9(木)</span>
+          <span class="timeline-tag tag-goods">グッズ</span>
+        </div>
+        <h4>ミスタードーナツとの初コラボ「Mrs. Donut」詳細決定</h4>
+        <p>りんご型生地を使った限定ドーナツ&パフェの詳細が発表。7/13(月)よりミスドネットオーダーで地域別に先行予約開始、8/7(金)より店頭発売予定です。</p>
+        <div class="timeline-foot">
+          <div class="src-link">出典: <a href="https://natalie.mu/music/news/680085" target="_blank" rel="noopener noreferrer">音楽ナタリー</a> / <a href="https://mrsgreenapple.com/news/1/?lang=en" target="_blank" rel="noopener noreferrer">公式サイト</a></div>
+          <button class="share-x-btn" data-share-text="Mrs. GREEN APPLE×ミスタードーナツ初コラボ「Mrs. Donut」詳細決定!7/13から先行予約だよ🍏" data-share-anchor="news-5">𝕏 シェア</button>
+        </div>
+      </div>
+
+      <div class="timeline-item" id="news-6">
+        <div class="timeline-head">
+          <span class="timeline-date">7/10(金)〜11(土)</span>
+          <span class="timeline-tag tag-live">ライブ</span>
+        </div>
+        <h4>新エンタテインメントショー『CEREMONY』をKアリーナ横浜で開催</h4>
+        <p>Mrs. GREEN APPLE presents の新形式ショー『CEREMONY』が2日間にわたり神奈川・Kアリーナ横浜で開催されました。</p>
+        <div class="timeline-foot">
+          <div class="src-link">出典: <a href="https://mrsgreenapple.com/news/1/?lang=en" target="_blank" rel="noopener noreferrer">公式サイト NEWS</a></div>
+          <button class="share-x-btn" data-share-text="新エンタテインメントショー『CEREMONY』がKアリーナ横浜で開催されたよ🍏" data-share-anchor="news-6">𝕏 シェア</button>
+        </div>
+      </div>
+
+      <div class="timeline-item" id="news-7">
+        <div class="timeline-head">
+          <span class="timeline-date">7/10(金)</span>
+          <span class="timeline-tag tag-release">音源</span>
+        </div>
+        <h4>新曲「Brand New」が映画『スパイダーマン:ブランド・ニュー・デイ』日本版主題歌に</h4>
+        <p>大森元貴が書き下ろした新曲「Brand New」が同作の日本版主題歌に決定。新予告編も公開されました。</p>
+        <div class="timeline-foot">
+          <div class="src-link">出典: <a href="https://mrsgreenapple.com/news/detail/22746" target="_blank" rel="noopener noreferrer">公式サイト NEWS</a> / <a href="https://natalie.mu/music/news/680122" target="_blank" rel="noopener noreferrer">音楽ナタリー</a></div>
+          <button class="share-x-btn" data-share-text="新曲「Brand New」が映画『スパイダーマン:ブランド・ニュー・デイ』日本版主題歌に決定したよ🍏" data-share-anchor="news-7">𝕏 シェア</button>
+        </div>
+      </div>
+
+      <div class="timeline-item upcoming" id="news-8">
+        <div class="timeline-head">
+          <span class="timeline-date">7/17(金)予定</span>
+          <span class="timeline-tag tag-event">イベント</span>
+        </div>
+        <h4>テレビ朝日「Mステ 1500回記念 夏の2時間SP」出演決定</h4>
+        <p>7/17(金)放送のミュージックステーション特番に出演し、新曲「Brand New」を披露予定です。</p>
+        <div class="timeline-foot">
+          <div class="src-link">出典: <a href="https://mrsgreenapple.com/news/detail/22777" target="_blank" rel="noopener noreferrer">公式サイト NEWS</a></div>
+          <button class="share-x-btn" data-share-text="Mrs. GREEN APPLE、7/17放送「Mステ 1500回記念 夏の2時間SP」出演決定!新曲「Brand New」披露予定だよ🍏" data-share-anchor="news-8">𝕏 シェア</button>
+        </div>
+      </div>
+
+    </div>
+    <p style="font-size:.75rem;color:#999;">※このタイムラインはファンが公式発表を要約したものです。日程・内容は変更になる場合がありますので、必ず公式サイト・公式SNSで最新情報をご確認ください。</p>
+  </section>
+
+  <!-- ===== 公式Xギャラリー ===== -->
+  <section id="x-gallery">
+    <div class="section-title"><span class="bar"></span>公式Xでの発信</div>
+    <p class="x-gallery-intro">Mrs. GREEN APPLE公式X(<a href="https://x.com/AORINGOHUZIN" target="_blank" rel="noopener noreferrer" style="color:var(--apple-green-dark);font-weight:700;">@AORINGOHUZIN</a>)の投稿をXの公式埋め込み機能でそのまま表示しています。写真・動画は投稿元(X)から直接読み込まれます。</p>
+    <div class="x-gallery-grid">
+      <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">Mrs. GREEN APPLE New Artist Photo</p>&mdash; Mrs. GREEN APPLE (@AORINGOHUZIN) <a href="https://twitter.com/AORINGOHUZIN/status/1970412841053364236">2025年</a></blockquote>
+      <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">Mrs. GREEN APPLE×Mister Donut コラボレーション「Mrs. Donut」</p>&mdash; Mrs. GREEN APPLE (@AORINGOHUZIN) <a href="https://twitter.com/AORINGOHUZIN/status/2075105218363310359">2026年</a></blockquote>
+      <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">映画『スパイダーマン:ブランド・ニュー・デイ』日本版主題歌「Brand New」</p>&mdash; Mrs. GREEN APPLE (@AORINGOHUZIN) <a href="https://twitter.com/AORINGOHUZIN/status/2072817740021440856">2026年</a></blockquote>
+    </div>
+    <p style="font-size:.75rem;color:#999;margin-top:16px;">※埋め込みが表示されない場合、投稿が削除・非公開になっているか、ネットワーク環境でXへのアクセスがブロックされている可能性があります。その場合は直接<a href="https://x.com/AORINGOHUZIN" target="_blank" rel="noopener noreferrer" style="color:var(--apple-green-dark);font-weight:700;">公式X</a>をご確認ください。</p>
+  </section>
+
+  <!-- ===== ライブ・イベントカウントダウン ===== -->
+  <section>
+    <div class="countdown-box">
+      <h2>🎤 次の楽しみまでカウントダウン</h2>
+      <p style="opacity:.9;font-size:.9rem;">※このカウンターは公式発表とは無関係のサンプル表示です。実際の日程はメンバー・レーベル公式の発表をご確認ください。</p>
+      <div class="countdown-nums" id="countdownNums"></div>
+    </div>
+  </section>
+
+  <!-- ===== お知らせ ===== -->
+  <section id="news">
+    <div class="section-title"><span class="bar"></span>お知らせ・更新情報</div>
+    <ul class="news-list">
+      <li><span class="news-tag">運営</span><span class="news-date">2026.07.12</span>「JAM'S BASE」をオープンしました!今後X(旧Twitter)でも情報発信していきます。</li>
+      <li><span class="news-tag">更新</span><span class="news-date">2026.07.10</span>「今週のミセス最新情報」コーナーを追加。話題をまとめてチェックできます。</li>
+      <li><span class="news-tag">お願い</span><span class="news-date">2026.07.08</span>当サイトは非公式のファン運営コンテンツです。掲載情報は必ず公式発表をご確認ください。</li>
+    </ul>
+  </section>
+
+  <!-- ===== ディスコグラフィー ===== -->
+  <section id="discography">
+    <div class="section-title"><span class="bar"></span>ディスコグラフィー(リリース順)</div>
+    <p style="font-size:.85rem;color:#777;margin:-6px 0 20px;">オリジナルアルバムをリリース順(新しい順)に掲載。「▶ 再生する」をワンクリックすると、その場で代表曲の公式MVが流れます。</p>
+    <div class="discography-list">
+
+      <div class="disco-row upcoming" id="album-6th">
+        <div class="disco-cover" style="background:linear-gradient(135deg,var(--apple-red),#ff8a6b);">🍎</div>
+        <div class="disco-info">
+          <div class="disco-title">6th Album(タイトル未定)</div>
+          <div class="disco-meta">2026.09.30 発売予定</div>
+        </div>
+        <a class="disco-official-btn" href="https://mrsgreenapple.com/discography/?lang=en" target="_blank" rel="noopener noreferrer">公式サイトで詳細を見る</a>
+        <button class="share-x-btn" data-share-text="Mrs. GREEN APPLE 6thアルバム、2026.09.30発売予定!楽しみ🍏" data-share-anchor="album-6th">𝕏 シェア</button>
+      </div>
+
+      <div class="disco-row" data-yt="CN-Ja6jCweA" data-song="Magic" id="album-antenna">
+        <div class="disco-cover" style="background:linear-gradient(135deg,#8bc540,#5a9e2f);">🍏</div>
+        <div class="disco-info">
+          <div class="disco-title">ANTENNA</div>
+          <div class="disco-meta">5th Album ・ 2023.07.05</div>
+        </div>
+        <button class="disco-play-btn" type="button">▶ 再生する<span class="disco-play-sub">「Magic」MV</span></button>
+        <button class="share-x-btn" data-share-text="Mrs. GREEN APPLE「ANTENNA」を聴いてる🍏「Magic」おすすめ!" data-share-anchor="album-antenna">𝕏 シェア</button>
+        <div class="disco-player"></div>
+      </div>
+
+      <div class="disco-row" data-yt="m34DPnRUfMU" data-song="青と夏" id="album-attitude">
+        <div class="disco-cover" style="background:linear-gradient(135deg,#f2b705,#ffdd8a);">🎧</div>
+        <div class="disco-info">
+          <div class="disco-title">Attitude</div>
+          <div class="disco-meta">4th Album ・ 2019.10.02</div>
+        </div>
+        <button class="disco-play-btn" type="button">▶ 再生する<span class="disco-play-sub">「青と夏」MV</span></button>
+        <button class="share-x-btn" data-share-text="Mrs. GREEN APPLE「Attitude」を聴いてる🍏「青と夏」おすすめ!" data-share-anchor="album-attitude">𝕏 シェア</button>
+        <div class="disco-player"></div>
+      </div>
+
+      <div class="disco-row" data-yt="PbISczErpKY" data-song="WanteD! WanteD!" id="album-ensemble">
+        <div class="disco-cover" style="background:linear-gradient(135deg,#5a9e2f,#2b6b1a);">🎶</div>
+        <div class="disco-info">
+          <div class="disco-title">ENSEMBLE</div>
+          <div class="disco-meta">3rd Album ・ 2018.04.18</div>
+        </div>
+        <button class="disco-play-btn" type="button">▶ 再生する<span class="disco-play-sub">「WanteD! WanteD!」MV</span></button>
+        <button class="share-x-btn" data-share-text="Mrs. GREEN APPLE「ENSEMBLE」を聴いてる🍏「WanteD! WanteD!」おすすめ!" data-share-anchor="album-ensemble">𝕏 シェア</button>
+        <div class="disco-player"></div>
+      </div>
+
+      <div class="disco-row" data-yt="hvYuK-wfvTY" data-song="In the Morning" id="album-selftitled">
+        <div class="disco-cover" style="background:linear-gradient(135deg,#e6533c,#ff8a6b);">💽</div>
+        <div class="disco-info">
+          <div class="disco-title">Mrs. GREEN APPLE</div>
+          <div class="disco-meta">2nd Album(セルフタイトル) ・ 2017.01.11</div>
+        </div>
+        <button class="disco-play-btn" type="button">▶ 再生する<span class="disco-play-sub">「In the Morning」MV</span></button>
+        <button class="share-x-btn" data-share-text="Mrs. GREEN APPLE「Mrs. GREEN APPLE」を聴いてる🍏「In the Morning」おすすめ!" data-share-anchor="album-selftitled">𝕏 シェア</button>
+        <div class="disco-player"></div>
+      </div>
+
+      <div class="disco-row" data-yt="no_rVjwbGWE" data-song="Speaking" id="album-twelve">
+        <div class="disco-cover" style="background:linear-gradient(135deg,#ff8a6b,#e6533c);">🎼</div>
+        <div class="disco-info">
+          <div class="disco-title">TWELVE</div>
+          <div class="disco-meta">1st Album ・ 2016.01.13</div>
+        </div>
+        <button class="disco-play-btn" type="button">▶ 再生する<span class="disco-play-sub">「Speaking」MV</span></button>
+        <button class="share-x-btn" data-share-text="Mrs. GREEN APPLE「TWELVE」を聴いてる🍏「Speaking」おすすめ!" data-share-anchor="album-twelve">𝕏 シェア</button>
+        <div class="disco-player"></div>
+      </div>
+
+    </div>
+    <p style="font-size:.75rem;color:#999;margin-top:14px;">※ミニアルバム・ベストアルバム等は割愛しています。正式なディスコグラフィーは<a href="https://mrsgreenapple.com/discography/?lang=en" target="_blank" rel="noopener noreferrer" style="color:var(--apple-green-dark);font-weight:700;">公式サイト</a>をご確認ください。「▶ 再生する」は各アルバムを代表する1曲の公式YouTube MVをその場で再生します(YouTube公式チャンネルの埋め込みです)。</p>
+  </section>
+
+  <!-- ===== X誘導 ===== -->
+  <section id="x-follow">
+    <div class="x-panel">
+      <h2>📣 最新情報はXでお届けします</h2>
+      <p>最新情報の更新通知や、ファンサイト限定の小ネタ・アンケートは新設のX(旧Twitter)アカウントで発信予定!フォローして見逃し防止🍏</p>
+      <a class="x-follow-btn" href="https://x.com/YOUR_X_HANDLE" target="_blank" rel="noopener noreferrer">
+        <span class="xicon">𝕏</span> 公式運営Xをフォローする
+      </a>
+      <p class="x-note">※上記はサイト運営者による非公式ファンアカウントです。アーティスト本人・所属事務所とは関係ありません。URLは開設後に差し替えてください。</p>
+    </div>
+  </section>
+
+  <!-- ===== アフィリエイト ===== -->
+  <section id="affiliate">
+    <div class="section-title"><span class="bar"></span>もっと楽しむグッズ・音源</div>
+    <div class="affiliate-notice">
+      💡 本セクションのリンクにはアフィリエイトリンクが含まれる場合があります。購入いただくとサイト運営の励みになります。価格・在庫は販売サイトにてご確認ください。
+    </div>
+    <div class="aff-grid">
+      <div class="aff-card" id="goods-album">
+        <div class="aff-thumb" style="background:linear-gradient(135deg,#8bc540,#5a9e2f);">💿</div>
+        <h4>最新アルバム(初回限定盤)</h4>
+        <div class="price">CD+Blu-ray仕様</div>
+        <a class="aff-btn" href="https://www.amazon.co.jp/s?k=Mrs.GREEN+APPLE&tag=YOUR_ASSOCIATE_ID-22" target="_blank" rel="noopener sponsored nofollow">Amazonで探す</a>
+        <button class="share-x-btn" style="margin-top:8px;" data-share-text="Mrs. GREEN APPLEの最新アルバム(初回限定盤)気になる🍏" data-share-anchor="goods-album">𝕏 シェア</button>
+      </div>
+      <div class="aff-card" id="goods-tshirt">
+        <div class="aff-thumb" style="background:linear-gradient(135deg,#e6533c,#ff8a6b);">🎽</div>
+        <h4>ライブグッズ・Tシャツ</h4>
+        <div class="price">ツアーグッズ各種</div>
+        <a class="aff-btn" href="https://www.amazon.co.jp/s?k=Mrs.GREEN+APPLE+グッズ&tag=YOUR_ASSOCIATE_ID-22" target="_blank" rel="noopener sponsored nofollow">Amazonで探す</a>
+        <button class="share-x-btn" style="margin-top:8px;" data-share-text="Mrs. GREEN APPLEのライブグッズ・Tシャツ欲しい🍏" data-share-anchor="goods-tshirt">𝕏 シェア</button>
+      </div>
+      <div class="aff-card" id="goods-bluray">
+        <div class="aff-thumb" style="background:linear-gradient(135deg,#f2b705,#ffdd8a);">🎫</div>
+        <h4>ライブBlu-ray/DVD</h4>
+        <div class="price">映像作品</div>
+        <a class="aff-btn" href="https://www.amazon.co.jp/s?k=Mrs.GREEN+APPLE+Blu-ray&tag=YOUR_ASSOCIATE_ID-22" target="_blank" rel="noopener sponsored nofollow">Amazonで探す</a>
+        <button class="share-x-btn" style="margin-top:8px;" data-share-text="Mrs. GREEN APPLEのライブBlu-ray/DVD観たい🍏" data-share-anchor="goods-bluray">𝕏 シェア</button>
+      </div>
+      <div class="aff-card" id="goods-photobook">
+        <div class="aff-thumb" style="background:linear-gradient(135deg,#5a9e2f,#2b6b1a);">📖</div>
+        <h4>ファンブック・写真集</h4>
+        <div class="price">保存版アイテム</div>
+        <a class="aff-btn" href="https://www.amazon.co.jp/s?k=Mrs.GREEN+APPLE+写真集&tag=YOUR_ASSOCIATE_ID-22" target="_blank" rel="noopener sponsored nofollow">Amazonで探す</a>
+        <button class="share-x-btn" style="margin-top:8px;" data-share-text="Mrs. GREEN APPLEのファンブック・写真集チェック中🍏" data-share-anchor="goods-photobook">𝕏 シェア</button>
+      </div>
+    </div>
+    <p style="font-size:.75rem;color:#999;margin-top:14px;">
+      Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。<br>
+      ※リンク先URLの <code>tag=YOUR_ASSOCIATE_ID-22</code> の部分は、ご自身のAmazonアソシエイトIDに書き換えてご利用ください。楽天アフィリエイト等、他ASPのリンクに差し替えることも可能です。
+    </p>
+  </section>
+
+  <div class="disclaimer-box">
+    <strong>本サイトについて:</strong><br>
+    「JAM'S BASE」はミセスグリーンアップル(Mrs. GREEN APPLE)を応援するファン=「JAM'S」が個人で運営する非公式ファンサイトです。アーティスト本人・所属事務所・レコード会社とは一切関係ありません。<br>
+    掲載画像は使用せず、アイコン・イラスト風の装飾のみで構成しています。楽曲の歌詞等、著作権で保護されたコンテンツの転載は行っておりません。<br>
+    正式な情報は必ず公式サイト・公式SNS・所属事務所の発表をご確認ください。掲載内容の削除等のご要望は運営までご連絡ください。
+  </div>
+
+</main>
+
+<footer>
+  <p>🍏 JAM'S BASE(ジャムベ・非公式ファンサイト) — Fan-made, not affiliated with the artist or their label.</p>
+  <p>&copy; <span id="footYear"></span> JAM'S BASE. This is an unofficial fan site.</p>
+</footer>
+
+<script>
+(function(){
+  document.getElementById('footYear').textContent = new Date().getFullYear();
+
+  // ---------- カウントダウン(サンプル:次の月末までの日数など) ----------
+  function renderCountdown(){
+    const now = new Date();
+    const target = new Date(now.getFullYear(), now.getMonth()+1, 0, 23,59,59); // 今月末をサンプルターゲットに
+    let diff = target - now;
+    if(diff < 0) diff = 0;
+    const days = Math.floor(diff/(1000*60*60*24));
+    const hours = Math.floor(diff/(1000*60*60)%24);
+    const mins = Math.floor(diff/(1000*60)%60);
+    const secs = Math.floor(diff/1000%60);
+    const box = document.getElementById('countdownNums');
+    box.innerHTML =
+      `<div><span class="num">${days}</span><span class="unit">日</span></div>` +
+      `<div><span class="num">${hours}</span><span class="unit">時間</span></div>` +
+      `<div><span class="num">${mins}</span><span class="unit">分</span></div>` +
+      `<div><span class="num">${secs}</span><span class="unit">秒</span></div>`;
+  }
+  renderCountdown();
+  setInterval(renderCountdown, 1000);
+
+  // ---------- ディスコグラフィー ワンクリック再生 ----------
+  document.querySelectorAll('.disco-play-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const row = btn.closest('.disco-row');
+      const player = row.querySelector('.disco-player');
+      const videoId = row.getAttribute('data-yt');
+      const songName = row.getAttribute('data-song');
+
+      if(player.childElementCount > 0){
+        player.innerHTML = '';
+        btn.classList.remove('is-playing');
+        btn.innerHTML = '▶ 再生する<span class="disco-play-sub">「' + songName + '」MV</span>';
+        return;
+      }
+
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube.com/embed/' + videoId + '?autoplay=1';
+      iframe.title = songName + ' - Official Music Video';
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture';
+      iframe.allowFullscreen = true;
+      player.appendChild(iframe);
+
+      btn.classList.add('is-playing');
+      btn.innerHTML = '✕ 閉じる<span class="disco-play-sub">「' + songName + '」MV</span>';
+    });
+  });
+
+  // ---------- Xでシェア ----------
+  document.querySelectorAll('.share-x-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const text = btn.getAttribute('data-share-text') || '';
+      const anchor = btn.getAttribute('data-share-anchor');
+      const baseUrl = location.href.split('#')[0];
+      const shareUrl = anchor ? baseUrl + '#' + anchor : baseUrl;
+      const intentUrl = 'https://twitter.com/intent/tweet'
+        + '?text=' + encodeURIComponent(text)
+        + '&url=' + encodeURIComponent(shareUrl)
+        + '&hashtags=' + encodeURIComponent('MrsGREENAPPLE,JAMSBASE');
+      window.open(intentUrl, '_blank', 'noopener,noreferrer,width=560,height=460');
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
